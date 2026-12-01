@@ -7338,7 +7338,8 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".ARUB"
+        "suffix": ".ARUB",
+        "swMajor": "43"
       }
     ]
   },
@@ -7360,7 +7361,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -7383,7 +7385,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -7410,7 +7413,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -17032,7 +17036,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -17058,7 +17063,8 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".AVS"
+        "suffix": ".AVS",
+        "swMajor": "43"
       }
     ]
   },
@@ -17079,7 +17085,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -17099,7 +17106,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -17146,7 +17154,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -17166,7 +17175,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -17184,6 +17194,12 @@ export default {
     ],
     "regions": [
       "KR"
+    ],
+    "variants": [
+      {
+        "codename": "queue",
+        "swMajor": "43"
+      }
     ]
   },
   "OLEDB5PCA": {
@@ -17205,7 +17221,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -17256,7 +17273,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -17276,7 +17294,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -17300,7 +17319,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -17325,7 +17345,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -17344,7 +17365,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -20531,8 +20553,7 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue",
-        "suffix": ".ATR"
+        "codename": "queue"
       }
     ]
   },
@@ -21594,7 +21615,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -21617,7 +21639,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -21648,7 +21671,8 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -21692,7 +21716,8 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -21725,7 +21750,8 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -21770,7 +21796,8 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".ADRB"
+        "suffix": ".ADRB",
+        "swMajor": "43"
       }
     ]
   },
@@ -21800,7 +21827,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -21830,7 +21858,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -21860,7 +21889,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -21888,7 +21918,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -21910,7 +21941,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -21935,7 +21967,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -21958,7 +21991,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -21982,7 +22016,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22010,7 +22045,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22078,7 +22114,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22106,7 +22143,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22135,7 +22173,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22159,7 +22198,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22189,7 +22229,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22213,7 +22254,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22235,7 +22277,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22267,7 +22310,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22291,7 +22335,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22333,7 +22378,8 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -22362,7 +22408,8 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -22396,7 +22443,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22429,7 +22477,8 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -22457,7 +22506,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22482,7 +22532,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22503,7 +22554,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22530,7 +22582,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22554,7 +22607,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22587,7 +22641,8 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -22624,7 +22679,8 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -22645,7 +22701,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22669,7 +22726,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22689,7 +22747,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22709,7 +22768,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22755,7 +22815,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22816,7 +22877,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22840,7 +22902,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22865,7 +22928,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22885,7 +22949,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22911,7 +22976,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22932,7 +22998,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -22968,7 +23035,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -23003,7 +23071,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -24587,7 +24656,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -26805,7 +26875,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -26829,7 +26900,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -26867,7 +26939,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -26899,7 +26972,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -26932,7 +27006,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -26962,7 +27037,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -26988,7 +27064,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27013,7 +27090,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27039,7 +27117,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27063,7 +27142,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27088,7 +27168,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27127,7 +27208,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27152,7 +27234,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27181,7 +27264,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27206,7 +27290,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27232,7 +27317,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27256,7 +27342,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27277,7 +27364,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27312,7 +27400,8 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -27343,7 +27432,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27370,7 +27460,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27404,7 +27495,8 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -27429,7 +27521,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27453,7 +27546,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27478,7 +27572,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27500,7 +27595,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27523,7 +27619,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27598,7 +27695,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27620,7 +27718,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27645,7 +27744,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27679,7 +27779,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -27703,7 +27804,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -28766,7 +28868,8 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -28790,7 +28893,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -28815,7 +28919,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -28839,7 +28944,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -28871,7 +28977,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -28894,7 +29001,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -28918,7 +29026,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -28953,7 +29062,8 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -28974,7 +29084,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -28995,7 +29106,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -29040,7 +29152,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -29059,7 +29172,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -29078,7 +29192,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -29201,7 +29316,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -29220,7 +29336,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -29239,7 +29356,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -29259,7 +29377,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -29278,7 +29397,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -31003,6 +31123,11 @@ export default {
     ],
     "regions": [
       "TW"
+    ],
+    "variants": [
+      {
+        "codename": "queue"
+      }
     ]
   },
   "QNED70AUA": {
@@ -32463,7 +32588,8 @@ export default {
       {
         "machine": "k25lp",
         "codename": "queue",
-        "otaId": "HE_DTV_W25P_AFADATAA"
+        "otaId": "HE_DTV_W25P_AFADATAA",
+        "swMajor": "43"
       }
     ]
   },
@@ -34639,7 +34765,8 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -34660,7 +34787,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -34683,7 +34811,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -34701,7 +34830,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -34725,7 +34855,8 @@ export default {
         "otaId": "HE_DTV_W25P_AFADATAA"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -34744,7 +34875,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -34811,7 +34943,8 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".AWH"
+        "suffix": ".AWH",
+        "swMajor": "43"
       }
     ]
   },
@@ -34832,7 +34965,8 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".ACC"
+        "suffix": ".ACC",
+        "swMajor": "43"
       }
     ]
   },
@@ -34856,7 +34990,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -34898,7 +35033,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -35747,7 +35883,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -35803,7 +35940,8 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -35846,7 +35984,8 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -35924,7 +36063,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -35947,7 +36087,8 @@ export default {
         "otaId": "HE_DTV_W25P_AFADATAA"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -35978,7 +36119,8 @@ export default {
       {
         "broadcast": "isdb",
         "codename": "queue",
-        "suffix": ".AWC"
+        "suffix": ".AWH",
+        "swMajor": "43"
       }
     ]
   },
@@ -36009,7 +36151,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -36389,7 +36532,7 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEUD"
       }
     ]
   },
@@ -36647,7 +36790,8 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -37087,7 +37231,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -37146,7 +37291,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -37516,7 +37662,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -37538,8 +37685,23 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
+    ]
+  },
+  "QNED91BKA": {
+    "series": "QNED91",
+    "broadcast": "atsc",
+    "machine": "k24n",
+    "codename": "queue",
+    "otaId": "HE_DTV_W25H_AFADATAA",
+    "sizes": [
+      65,
+      75
+    ],
+    "regions": [
+      "KR"
     ]
   },
   "QNED91CPA": {
@@ -37775,7 +37937,8 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".ADKQ"
+        "suffix": ".ADKQ",
+        "swMajor": "43"
       }
     ]
   },
@@ -37796,7 +37959,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -37851,7 +38015,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -37873,7 +38038,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -37925,7 +38091,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -37984,7 +38151,8 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".ANRQ"
+        "suffix": ".ANRQ",
+        "swMajor": "43"
       }
     ]
   },
@@ -38042,7 +38210,8 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".AVSQ"
+        "suffix": ".AVSQ",
+        "swMajor": "43"
       }
     ]
   },
@@ -38604,7 +38773,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -38626,7 +38796,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -38657,7 +38828,8 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -38676,7 +38848,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -38698,7 +38871,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -38718,7 +38892,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -38740,12 +38915,20 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       },
       {
         "machine": "k25lp",
         "otaId": "HE_DTV_W25P_AFADATAA",
         "suffix": ".ACC"
+      },
+      {
+        "machine": "k25lp",
+        "codename": "queue",
+        "otaId": "HE_DTV_W25P_AFADATAA",
+        "suffix": ".ACC",
+        "swMajor": "43"
       }
     ]
   },
@@ -41409,8 +41592,7 @@ export default {
         "otaId": "HE_DTV_W25G_AFABATAA"
       },
       {
-        "codename": "queue",
-        "suffix": ".ACC"
+        "codename": "queue"
       }
     ]
   },
@@ -41885,7 +42067,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -62486,6 +62669,11 @@ export default {
           "MX",
           "PE"
         ]
+      },
+      {
+        "broadcast": "isdb",
+        "codename": "queue",
+        "suffix": ".AWZQ"
       },
       {
         "broadcast": "isdb",
