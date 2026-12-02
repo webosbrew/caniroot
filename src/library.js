@@ -13,6 +13,7 @@ export const DeviceExploitType = {
   MVPD: 'mvpd',
   DangBro: 'dangbro',
   SlopBro: 'slopbro',
+  ManifestBro: 'manifestbro',
 };
 
 export class DeviceExploitAvailabilities {
