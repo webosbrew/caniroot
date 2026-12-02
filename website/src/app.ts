@@ -77,6 +77,11 @@ class App extends Component<AppProps, AppState> {
             url: 'https://github.com/throwaway96/slopbro',
         },
         {
+            name: 'ManifestBro',
+            key: DeviceExploitType.ManifestBro,
+            url: 'https://github.com/slatinsky/manifestbro',
+        },
+        {
             name: 'DangBro',
             key: DeviceExploitType.DangBro,
             url: 'https://azoffshowy.github.io/dangbro/',

@@ -22,6 +22,7 @@ export enum DeviceExploitType {
     MVPD = 'mvpd',
     DangBro = 'dangbro',
     SlopBro = 'slopbro',
+    ManifestBro = 'manifestbro',
 }
 
 export type DeviceExploitAvailabilitiesData = {
@@ -41,6 +42,7 @@ export class DeviceExploitAvailabilities implements DeviceExploitAvailabilitiesD
     readonly mvpd?: ExploitAvailability;
     readonly dangbro?: ExploitAvailability;
     readonly slopbro?: ExploitAvailability;
+    readonly manifestbro?: ExploitAvailability;
 
     private constructor();
 
