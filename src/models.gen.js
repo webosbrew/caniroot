@@ -200,10 +200,12 @@ export default {
     ],
     "variants": [
       {
-        "codename": "number1"
+        "codename": "number1",
+        "swMajor": "13"
       },
       {
-        "codename": "ombre"
+        "codename": "ombre",
+        "swMajor": "23"
       },
       {
         "codename": "ponytail"
@@ -7610,10 +7612,12 @@ export default {
     ],
     "variants": [
       {
-        "codename": "number1"
+        "codename": "number1",
+        "swMajor": "13"
       },
       {
-        "codename": "ombre"
+        "codename": "ombre",
+        "swMajor": "23"
       },
       {
         "codename": "ponytail"
@@ -10283,6 +10287,26 @@ export default {
       "SG",
       "TH",
       "VN"
+    ],
+    "variants": [
+      {
+        "codename": "queue"
+      }
+    ]
+  },
+  "NANO80ATA": {
+    "series": "NANO80",
+    "broadcast": "dvb",
+    "machine": "k25lp",
+    "codename": "ponytail",
+    "otaId": "HE_DTV_W25P_AFADATAA",
+    "suffix": ".ATT",
+    "sizes": [
+      55,
+      65
+    ],
+    "regions": [
+      "TW"
     ],
     "variants": [
       {
@@ -14882,7 +14906,8 @@ export default {
         "codename": "ombre"
       },
       {
-        "codename": "ponytail"
+        "codename": "ponytail",
+        "swMajor": "33"
       }
     ]
   },
@@ -15746,7 +15771,8 @@ export default {
         "codename": "ombre"
       },
       {
-        "codename": "ponytail"
+        "codename": "ponytail",
+        "swMajor": "33"
       }
     ]
   },
@@ -17063,7 +17089,6 @@ export default {
     "variants": [
       {
         "codename": "queue",
-        "suffix": ".AVS",
         "swMajor": "43"
       }
     ]
@@ -20456,10 +20481,12 @@ export default {
     ],
     "variants": [
       {
-        "codename": "number1"
+        "codename": "number1",
+        "swMajor": "13"
       },
       {
-        "codename": "ombre"
+        "codename": "ombre",
+        "swMajor": "23"
       },
       {
         "codename": "ponytail"
@@ -26400,10 +26427,12 @@ export default {
     ],
     "variants": [
       {
-        "codename": "number1"
+        "codename": "number1",
+        "swMajor": "13"
       },
       {
-        "codename": "ombre"
+        "codename": "ombre",
+        "swMajor": "23"
       },
       {
         "codename": "ponytail"
@@ -33206,7 +33235,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "ponytail"
+        "codename": "ponytail",
+        "swMajor": "33"
       }
     ]
   },
@@ -34216,6 +34246,11 @@ export default {
     ],
     "regions": [
       "KR"
+    ],
+    "variants": [
+      {
+        "codename": "queue"
+      }
     ]
   },
   "QNED82ASA": {
@@ -37476,7 +37511,7 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".AWH"
+        "suffix": ".AWF"
       }
     ]
   },
@@ -40216,6 +40251,21 @@ export default {
       "PE"
     ]
   },
+  "SM8000PUA": {
+    "series": "SM80",
+    "broadcast": "atsc",
+    "machine": "k5lp",
+    "codename": "goldilocks2",
+    "otaId": "HE_DTV_W19P_AFADATAA",
+    "suffix": ".AWM",
+    "sizes": [
+      49,
+      55
+    ],
+    "regions": [
+      "MX"
+    ]
+  },
   "SM8050PLC": {
     "series": "SM80",
     "broadcast": "dvb",
@@ -42046,8 +42096,7 @@ export default {
     ],
     "variants": [
       {
-        "codename": "queue",
-        "suffix": ".BWZ"
+        "codename": "queue"
       }
     ]
   },
@@ -55827,7 +55876,7 @@ export default {
     "machine": "k6lp",
     "codename": "jhericurl",
     "otaId": "HE_DTV_W20P_AFADABAA",
-    "suffix": ".ATT",
+    "suffix": ".UTTSLJK",
     "sizes": [
       50,
       55,
@@ -61107,7 +61156,7 @@ export default {
         "machine": "k8hpp",
         "codename": "queue",
         "otaId": "HE_DTV_W23H_AFADATAA",
-        "suffix": ".ATV",
+        "suffix": ".APH",
         "sizes": [
           86
         ]
@@ -62187,7 +62236,8 @@ export default {
     ],
     "variants": [
       {
-        "codename": "ponytail"
+        "codename": "ponytail",
+        "swMajor": "33"
       }
     ]
   },
