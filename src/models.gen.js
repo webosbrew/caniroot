@@ -155,7 +155,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -182,7 +183,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -281,7 +283,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -6195,6 +6198,7 @@ export default {
       "32LM630BPTB.APH/ID",
       "32LM630BPTB.ATC/ID",
       "32LM630BPTB.ATC/SG",
+      "32LM630BPTB.ATM/ID",
       "32LM630BPTB.ATM/SG",
       "32LM630BPTB.ATM/TH",
       "32LM630BPTB.ATV/ID",
@@ -7025,7 +7029,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -7077,7 +7082,8 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -7111,7 +7117,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -7143,7 +7150,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -7230,7 +7238,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -7275,7 +7284,8 @@ export default {
       {
         "broadcast": "isdb",
         "codename": "queue",
-        "suffix": ".AWZ"
+        "suffix": ".AWZ",
+        "swMajor": "43"
       }
     ]
   },
@@ -7307,7 +7317,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -7450,7 +7461,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -7500,7 +7512,8 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -7535,7 +7548,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -7593,7 +7607,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -7659,7 +7674,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -7691,7 +7707,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -8562,6 +8579,21 @@ export default {
       "PL"
     ]
   },
+  "NANO753QA": {
+    "series": "NANO75",
+    "broadcast": "dvb",
+    "machine": "k8lp",
+    "codename": "mullet",
+    "otaId": "HE_DTV_W22P_AFADATAA",
+    "suffix": ".AEU",
+    "sizes": [
+      75,
+      86
+    ],
+    "regions": [
+      "HU"
+    ]
+  },
   "NANO753QC": {
     "series": "NANO75",
     "broadcast": "dvb",
@@ -8671,6 +8703,7 @@ export default {
           86
         ],
         "regions": [
+          "BE",
           "DE",
           "ES",
           "FR",
@@ -9556,6 +9589,11 @@ export default {
         "sizes": [
           86
         ]
+      },
+      {
+        "broadcast": "isdb",
+        "codename": "queue",
+        "suffix": ".AWHZ"
       }
     ]
   },
@@ -10582,6 +10620,10 @@ export default {
         "sizes": [
           86
         ]
+      },
+      {
+        "codename": "queue",
+        "suffix": ".AWF"
       }
     ]
   },
@@ -11143,6 +11185,9 @@ export default {
       {
         "codename": "ponytail",
         "swMajor": "33"
+      },
+      {
+        "codename": "queue"
       },
       {
         "machine": "k24",
@@ -15773,6 +15818,9 @@ export default {
       {
         "codename": "ponytail",
         "swMajor": "33"
+      },
+      {
+        "codename": "queue"
       }
     ]
   },
@@ -16371,11 +16419,11 @@ export default {
     ],
     "variants": [
       {
-        "codename": "ombre",
-        "swMajor": "03"
+        "codename": "queue"
       },
       {
-        "codename": "queue"
+        "codename": "ombre",
+        "swMajor": "03"
       }
     ]
   },
@@ -19779,7 +19827,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -19819,7 +19868,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -19871,7 +19921,8 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -19910,7 +19961,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -19951,7 +20003,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -19997,7 +20050,8 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -20041,7 +20095,8 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".API"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -20083,7 +20138,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -20121,7 +20177,8 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".AVS"
+        "suffix": ".AVS",
+        "swMajor": "43"
       }
     ]
   },
@@ -20153,7 +20210,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -20190,7 +20248,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -20226,7 +20285,8 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".ARU"
+        "suffix": ".ARU",
+        "swMajor": "43"
       }
     ]
   },
@@ -20257,7 +20317,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -20284,7 +20345,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -20312,7 +20374,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -20340,7 +20403,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -20366,7 +20430,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -20392,7 +20457,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -20425,7 +20491,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -20458,7 +20525,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -20542,7 +20610,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -20580,7 +20649,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -20617,7 +20687,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -20643,7 +20714,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -20676,7 +20748,8 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".ADGG"
+        "suffix": ".ADGG",
+        "swMajor": "43"
       }
     ]
   },
@@ -20705,7 +20778,8 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".ARU"
+        "suffix": ".ARU",
+        "swMajor": "43"
       }
     ]
   },
@@ -20733,7 +20807,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -20767,7 +20842,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -20794,7 +20870,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -20826,7 +20903,8 @@ export default {
         "swMajor": "03"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -24736,7 +24814,8 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".AVS"
+        "suffix": ".AVS",
+        "swMajor": "43"
       }
     ]
   },
@@ -24789,7 +24868,8 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -24823,7 +24903,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -26245,7 +26326,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -26295,7 +26377,8 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".ADRB"
+        "suffix": ".ADRB",
+        "swMajor": "43"
       }
     ]
   },
@@ -26345,7 +26428,8 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".AEU"
+        "suffix": ".AEU",
+        "swMajor": "43"
       }
     ]
   },
@@ -26373,7 +26457,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -26406,7 +26491,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -26487,7 +26573,8 @@ export default {
         "swMajor": "33"
       },
       {
-        "codename": "queue"
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -26524,7 +26611,8 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".ACC"
+        "suffix": ".ACC",
+        "swMajor": "43"
       }
     ]
   },
@@ -26556,7 +26644,8 @@ export default {
       },
       {
         "codename": "queue",
-        "suffix": ".ADKZ"
+        "suffix": ".ADKZ",
+        "swMajor": "43"
       }
     ]
   },
@@ -32165,6 +32254,11 @@ export default {
       {
         "codename": "ponytail",
         "swMajor": "33"
+      },
+      {
+        "broadcast": "isdb",
+        "codename": "queue",
+        "suffix": ".AWH"
       }
     ]
   },
@@ -33294,6 +33388,11 @@ export default {
       {
         "codename": "ponytail",
         "swMajor": "33"
+      },
+      {
+        "broadcast": "dvb",
+        "codename": "queue",
+        "suffix": ".ATC"
       }
     ]
   },
@@ -42073,6 +42172,12 @@ export default {
     "regions": [
       "SA",
       "ZA"
+    ],
+    "variants": [
+      {
+        "codename": "queue",
+        "suffix": ".AFKE"
+      }
     ]
   },
   "UA8550PSA": {
@@ -48960,6 +49065,7 @@ export default {
       "43UJ750V.AEN/SE",
       "43UJ750V.AEU/AT",
       "43UJ750V.AEU/DE",
+      "43UJ750V.AEU/ES",
       "43UJ750V.AEU/FR",
       "43UJ750V.AEU/HU",
       "43UJ750V.AEU/IT",
@@ -50383,7 +50489,8 @@ export default {
       "MY",
       "NZ",
       "SG",
-      "TH"
+      "TH",
+      "VN"
     ],
     "variants": [
       {
@@ -50391,14 +50498,6 @@ export default {
         "otaId": "HE_DTV_W18H_AFADABAA",
         "sizes": [
           86
-        ],
-        "regions": [
-          "AU",
-          "ID",
-          "MY",
-          "NZ",
-          "SG",
-          "VN"
         ]
       }
     ]
@@ -60209,6 +60308,11 @@ export default {
       {
         "codename": "ponytail",
         "swMajor": "33"
+      },
+      {
+        "broadcast": "isdb",
+        "codename": "queue",
+        "suffix": ".ATI"
       }
     ]
   },
@@ -60261,6 +60365,10 @@ export default {
       {
         "codename": "ponytail",
         "swMajor": "33"
+      },
+      {
+        "codename": "queue",
+        "suffix": ".ATM"
       }
     ]
   },
@@ -60686,6 +60794,11 @@ export default {
       {
         "codename": "ponytail",
         "swMajor": "33"
+      },
+      {
+        "broadcast": "atsc",
+        "codename": "queue",
+        "suffix": ".AWM"
       }
     ]
   },
@@ -61153,6 +61266,10 @@ export default {
         "swMajor": "33"
       },
       {
+        "codename": "queue",
+        "suffix": ".ATI"
+      },
+      {
         "machine": "k8hpp",
         "codename": "queue",
         "otaId": "HE_DTV_W23H_AFADATAA",
@@ -61522,6 +61639,9 @@ export default {
       {
         "codename": "ponytail",
         "swMajor": "33"
+      },
+      {
+        "codename": "queue"
       }
     ]
   },
@@ -62279,6 +62399,9 @@ export default {
     ],
     "variants": [
       {
+        "codename": "queue"
+      },
+      {
         "codename": "ombre",
         "suffix": ".APH",
         "swMajor": "03"
@@ -62388,6 +62511,10 @@ export default {
       {
         "codename": "ponytail",
         "swMajor": "33"
+      },
+      {
+        "codename": "queue",
+        "suffix": ".ATV"
       }
     ]
   },
@@ -62500,6 +62627,11 @@ export default {
       {
         "codename": "ponytail",
         "swMajor": "33"
+      },
+      {
+        "broadcast": "isdb",
+        "codename": "queue",
+        "suffix": ".APH"
       }
     ]
   },
@@ -62574,6 +62706,9 @@ export default {
       {
         "codename": "ponytail",
         "swMajor": "33"
+      },
+      {
+        "codename": "queue"
       }
     ]
   },
@@ -62756,6 +62891,9 @@ export default {
       {
         "codename": "ponytail",
         "swMajor": "33"
+      },
+      {
+        "codename": "queue"
       }
     ]
   },
