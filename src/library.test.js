@@ -1,6 +1,7 @@
 import {describe, it} from 'node:test';
 import {DeviceExploitAvailabilities, DeviceModel, DeviceModelName} from "./library.js";
 import * as assert from "node:assert";
+import semver from "semver";
 
 describe('DeviceExploitAvailabilities', {only: true}, () => {
   it('should find for a valid OTA ID', () => {
@@ -18,7 +19,28 @@ describe('DeviceExploitAvailabilities', {only: true}, () => {
     assert.ok(DeviceExploitAvailabilities.byOTAID('HE_DTV_W22O_AFABATAA', 'mullet'));
     assert.ok(DeviceExploitAvailabilities.byOTAID('HE_DTV_W22O_AFABATAA', 'number1'));
     assert.ok(DeviceExploitAvailabilities.byOTAID('HE_DTV_W22O_AFABATAA', 'ombre'));
-  })
+  });
+
+  it('should omit slopbro below its minimum webOS version', () => {
+    const availability = DeviceExploitAvailabilities.byOTAID('HE_DTV_W18O_AFABATAA', 'goldilocks');
+    assert.ok(availability);
+    assert.strictEqual(availability.slopbro, undefined);
+  });
+
+  it('should record slopbro minimum version when data spans webOS 4.7', () => {
+    const availability = DeviceExploitAvailabilities.byOTAID('HE_DTV_W19O_AFABABAA', 'goldilocks2');
+    assert.ok(availability?.slopbro?.min);
+    const min = availability.slopbro.min;
+    const firstEligibleBuild = '04.70.05';
+    assert.ok(semver.satisfies(min.release, '>=4.7.0-0', {loose: true, includePrerelease: true}));
+    assert.ok(min.release.startsWith('4.7.0-'));
+    assert.ok(semver.gte(min.version, firstEligibleBuild, {loose: true}));
+    assert.deepStrictEqual(min, {
+      version: firstEligibleBuild,
+      release: '4.7.0-50005',
+      codename: 'goldilocks2-gulaga',
+    });
+  });
 });
 
 describe('DeviceModel', {only: true}, () => {

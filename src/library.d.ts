@@ -7,6 +7,7 @@ export declare interface FirmwareVersion {
 }
 
 export declare interface ExploitAvailability {
+    min?: FirmwareVersion;
     latest?: FirmwareVersion;
     patched?: FirmwareVersion;
 }
