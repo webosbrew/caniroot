@@ -1699,7 +1699,7 @@ export default {
     "machine": "m14tv",
     "codename": "afro",
     "otaId": "HE_DTV_WT1M_AFAAABAA",
-    "suffix": ".AFD",
+    "suffix": ".AMU",
     "sizes": [
       32,
       42,
@@ -8253,6 +8253,21 @@ export default {
       "SA"
     ]
   },
+  "MRGB95B6A": {
+    "series": "MRGB95",
+    "broadcast": "dvb",
+    "machine": "o26",
+    "codename": "queue",
+    "otaId": "HE_DTV_W26O_AFABATAA",
+    "suffix": ".AMAG",
+    "sizes": [
+      75,
+      86
+    ],
+    "regions": [
+      "AE"
+    ]
+  },
   "MRGB95BCA": {
     "series": "MRGB95",
     "broadcast": "dvb",
@@ -10056,7 +10071,7 @@ export default {
     "machine": "k6lp",
     "codename": "jhericurl",
     "otaId": "HE_DTV_W20P_AFADABAA",
-    "suffix": ".AFB",
+    "suffix": ".AMAG",
     "sizes": [
       75
     ],
@@ -13469,7 +13484,7 @@ export default {
     "machine": "o208k",
     "codename": "jhericurl",
     "otaId": "HE_DTV_W20K_AFADABAA",
-    "suffix": ".AMA",
+    "suffix": ".AMR",
     "sizes": [
       65,
       75
@@ -31434,6 +31449,12 @@ export default {
     ],
     "regions": [
       "HK"
+    ],
+    "variants": [
+      {
+        "codename": "queue",
+        "swMajor": "43"
+      }
     ]
   },
   "QNED70AEA": {
@@ -32303,7 +32324,7 @@ export default {
     "machine": "m23",
     "codename": "number1",
     "otaId": "HE_DTV_W23M_AFADATAA",
-    "suffix": ".AMVE",
+    "suffix": ".AMAG",
     "sizes": [
       55,
       65,
@@ -33623,6 +33644,10 @@ export default {
       {
         "codename": "ponytail",
         "swMajor": "33"
+      },
+      {
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -35246,6 +35271,12 @@ export default {
       "AT",
       "DE",
       "HU"
+    ],
+    "variants": [
+      {
+        "codename": "queue",
+        "swMajor": "43"
+      }
     ]
   },
   "QNED85A6C": {
@@ -41870,6 +41901,12 @@ export default {
     ],
     "regions": [
       "US"
+    ],
+    "variants": [
+      {
+        "codename": "queue",
+        "swMajor": "43"
+      }
     ]
   },
   "UA7100AUA": {
@@ -42659,7 +42696,7 @@ export default {
     "machine": "k25lp",
     "codename": "ponytail",
     "otaId": "HE_DTV_W25P_AFADATAA",
-    "suffix": ".AMEE",
+    "suffix": ".AMRG",
     "sizes": [
       43,
       50,
@@ -46953,6 +46990,20 @@ export default {
           "US"
         ]
       }
+    ]
+  },
+  "UH655T": {
+    "series": "UH65",
+    "broadcast": "dvb",
+    "machine": "m16",
+    "codename": "dreadlocks",
+    "otaId": "HE_DTV_W16M_AFADABAA",
+    "suffix": ".AWC",
+    "sizes": [
+      75
+    ],
+    "regions": [
+      "CO"
     ]
   },
   "UH655V": {
@@ -54944,7 +54995,7 @@ export default {
     "machine": "k6lp",
     "codename": "jhericurl",
     "otaId": "HE_DTV_W20P_AFADABAA",
-    "suffix": ".AMI",
+    "suffix": ".AMEG",
     "sizes": [
       49,
       55,
@@ -56321,7 +56372,7 @@ export default {
     "machine": "k6lp",
     "codename": "jhericurl",
     "otaId": "HE_DTV_W20P_AFADABAA",
-    "suffix": ".AMIG",
+    "suffix": ".AMA",
     "sizes": [
       55,
       65
@@ -61160,6 +61211,11 @@ export default {
       {
         "codename": "ponytail",
         "swMajor": "33"
+      },
+      {
+        "codename": "queue",
+        "suffix": ".AEUD",
+        "swMajor": "43"
       }
     ]
   },
@@ -61414,6 +61470,10 @@ export default {
       {
         "codename": "ponytail",
         "swMajor": "33"
+      },
+      {
+        "codename": "queue",
+        "swMajor": "43"
       }
     ]
   },
@@ -63474,6 +63534,22 @@ export default {
       },
       {
         "broadcast": "isdb",
+        "machine": "k8lpn2",
+        "codename": "queue",
+        "otaId": "HE_DTV_W24P_AFADATAA",
+        "suffix": ".AWZ",
+        "sizes": [
+          65
+        ],
+        "regions": [
+          "BR",
+          "CL",
+          "MX"
+        ],
+        "swMajor": "43"
+      },
+      {
+        "broadcast": "isdb",
         "codename": "queue",
         "suffix": ".AWZQ",
         "swMajor": "43"
@@ -63483,20 +63559,6 @@ export default {
         "codename": "ombre",
         "suffix": ".AWFQ",
         "swMajor": "03"
-      },
-      {
-        "broadcast": "atsc",
-        "machine": "k8lpn2",
-        "codename": "queue",
-        "otaId": "HE_DTV_W24P_AFADATAA",
-        "suffix": ".AWM",
-        "sizes": [
-          65
-        ],
-        "regions": [
-          "MX"
-        ],
-        "swMajor": "43"
       }
     ]
   },
