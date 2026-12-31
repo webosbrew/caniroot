@@ -14,6 +14,19 @@ describe('DeviceExploitAvailabilities', {only: true}, () => {
     assert.ok(DeviceExploitAvailabilities.byOTAID(missingOtaId, undefined, false));
   });
 
+  it('should report LH600T.AAU hardware ID as similar (no exact entry)', () => {
+    // 49LH600T-TB reports HE_DTV_W16R_AFAABABA (#131); only the sibling
+    // HE_DTV_W16R_AFAAABAA entry exists, so exact lookup misses and the
+    // prefix fallback is what the website shows as "similar".
+    const reportedOtaId = 'HE_DTV_W16R_AFAABABA';
+    assert.strictEqual(DeviceExploitAvailabilities.byOTAID(reportedOtaId, undefined, true), undefined);
+    const fallback = DeviceExploitAvailabilities.byOTAID(reportedOtaId);
+    assert.ok(fallback);
+    assert.strictEqual(fallback.otaId, 'HE_DTV_W16R_AFAAABAA');
+    assert.deepEqual(fallback.mvpd?.latest, {version: '05.70.50', release: '3.4.3-6213', codename: 'dreadlocks-digya'});
+    assert.strictEqual(fallback.rootmytv?.patched?.version, '05.70.35');
+  });
+
   it('should find correct availability for specified codename', () => {
     assert.ok(DeviceExploitAvailabilities.byOTAID('HE_DTV_W22O_AFABATAA', 'mullet'));
     assert.ok(DeviceExploitAvailabilities.byOTAID('HE_DTV_W22O_AFABATAA', 'number1'));

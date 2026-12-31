@@ -192,7 +192,7 @@ class App extends Component<AppProps, AppState> {
                 <div class="alert alert-warning mt-3">
                   <i class="bi bi-exclamation-triangle-fill me-2"></i>
                   We found rooting methods for a similar model (<code>${state.availability?.otaId}</code>),
-                  but not an exact match (<code>${model?.base.otaId}</code>). They may have different firmware versions.
+                  but not an exact match (<code>${state.term?.otaId || model?.base.otaId}</code>). They may have different firmware versions.
                 </div>
               `}
 
@@ -317,7 +317,13 @@ class App extends Component<AppProps, AppState> {
             candidates = series ? DeviceModel.findAll(series).filter(v => v.series === series) : undefined;
         }
 
-        const similar = model && availability && availability.otaId !== model.otaId;
+        // "Similar" means availability came from the byOTAID() prefix fallback
+        // rather than an exact OTA ID match. Compare against the OTA ID actually
+        // searched for: when searching by OTA ID, the fallback returns a sibling
+        // ID (e.g. LH600T.AAU reports HE_DTV_W16R_AFAABABA, which has no entry of
+        // its own), and comparing against model.otaId would hide that (#131).
+        const searchedOtaId = term.otaId || model?.otaId;
+        const similar = !!(availability && searchedOtaId && availability.otaId !== searchedOtaId);
         return {
             term,
             model: base && {base, current: model!!},
